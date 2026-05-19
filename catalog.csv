@@ -1,0 +1,6 @@
+AssessmentID,AssessmentName,TargetSkills,JobFamilies
+1,Cognitive Ability Test,"Problem Solving,Reasoning","Engineering,IT"
+2,Sales Aptitude Test,"Communication,Persuasion","Sales,Marketing"
+3,Leadership Judgement Indicator,"Leadership,Decision Making",Management
+4,Technical Coding Test,"Python,C++,Algorithms","IT,Software"
+5,Customer Service Simulation,"Empathy,Listening,Conflict Resolution","Support,Sales"
